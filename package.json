@@ -8,11 +8,12 @@
     "start": "nodemon built/index.js",
     "api-dev": "cross-env NODE_ENV=development nodemon built/index.js",
     "api-test": "cross-env NODE_ENV=test nodemon built/index.js",
-    "test": "cross-env NODE_ENV=test mocha built/test --opts built/test/mocha.opts"
+    "test": "cross-env NODE_ENV=test mocha built/test --opts built/test/mocha.opts",
+    "build": "gulp"
   },
   "engines": {
-    "node": "7.6.0",
-    "npm": "4.1.2"
+    "node": "22.x",
+    "npm": "10.x"
   },
   "author": "",
   "license": "ISC",
@@ -22,7 +23,7 @@
     "body-parser": "^1.15.2",
     "cors": "^2.7.1",
     "express": "^4.14.0",
-    "gulp": "^3.9.1",
+    "gulp": "^4.0.2",
     "gulp-typescript": "3.1.6",
     "jsonwebtoken": "^7.1.9",
     "moment": "^2.18.1",
